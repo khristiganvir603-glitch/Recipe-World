@@ -1,0 +1,14 @@
+# .NET build files
+bin/
+obj/
+.vs/
+
+# Local settings and secrets
+appsettings.Development.json
+.env
+.env.*
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

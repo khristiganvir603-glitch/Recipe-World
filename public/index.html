@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe World</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Recipe<span>World.</span></div>
+
+        <nav>
+            <a href="index.html" id="homeLink">Home</a>
+            <a href="recipes.html" id="recipesLink">Recipes</a>
+            <a href="#">About</a>
+          <a href="login.html" id="loginLink">Login</a>
+        </nav>
+
+       <select class="language" onchange="changeLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="hi">हिंदी</option>
+    <option value="mr">मराठी</option>
+</select>
+    </header>
+
+    <main class="hero">
+        <p class="tagline" id="welcome"></p>
+        <div class="food-banner">
+    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1200"
+         alt="Delicious food">
+</div>
+
+        <h1>Cooking is an art.<br>
+            <span>Make it delicious.</span>
+        </h1>
+
+        <p class="description" id="description"></p>
+
+        <button class="explore">Explore Recipes →</button>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes - Recipe World</title>
+    <link rel="stylesheet" href="style.css">
+  <script src="recipes-data.js" defer></script>
+<script src="recipe-translations.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Recipe<span>World.</span></div>
+<select class="language" id="languageSelect"
+        onchange="changeLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="hi">हिन्दी</option>
+    <option value="mr">मराठी</option>
+</select>
+
+
+        <nav>
+            <a href="index.html" id="homeLink">Home</a>
+            <a href="recipes.html" id="recipesLink">Recipes</a>
+            <a href="login.html" id="loginLink">Login</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <p class="tagline" id="welcome"></p>
+
+        <h1 id="heading">Discover Delicious Recipes</h1>
+
+        <p class="description" id="description">
+            Find your favourite homemade recipes.
+        </p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="recipeSearch"
+                placeholder="Search your dishes..."
+            >
+
+            <button id="searchButton" type="button">Search</button>
+
+            <button id="voiceSearch" type="button">
+                🎤 Voice Search
+            </button>
+        </div>
+
+        <section class="recipe-grid" id="recipeList"></section>
+    </main>
+
+    <footer class="site-footer">
+        <h3>Recipe World</h3>
+        <p><strong>Developed by Khristi Ganvir</strong></p>
+        <small>© 2026 Recipe World. All rights reserved.</small>
+    </footer>
+
+</body>
+</html>

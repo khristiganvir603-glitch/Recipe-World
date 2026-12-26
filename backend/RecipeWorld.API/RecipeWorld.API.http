@@ -1,0 +1,6 @@
+@RecipeWorld.API_HostAddress = http://localhost:5171
+
+GET {{RecipeWorld.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
