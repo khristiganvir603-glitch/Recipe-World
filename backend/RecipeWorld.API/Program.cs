@@ -81,8 +81,10 @@ try
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<RecipeDbContext>();
 
-    Console.WriteLine("Applying database migrations...");
-    db.Database.Migrate();
+   Console.WriteLine("Creating database tables...");
+db.Database.EnsureCreated();
+Console.WriteLine("Database tables created successfully.");
+    db.Database.EnsureCreated();
 
     Console.WriteLine("Database migrations applied successfully.");
 
