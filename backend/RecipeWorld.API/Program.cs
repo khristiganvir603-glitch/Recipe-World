@@ -73,25 +73,27 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 var app = builder.Build();
-app.UseCors("FrontendPolicy");
-using (var scope = app.Services.CreateScope())
-{
-    var db = scope.ServiceProvider.GetRequiredService<RecipeDbContext>();
 
-    RecipeSeeder.Seed(db);
-}
+app.UseCors("FrontendPolicy");
+
 try
 {
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<RecipeDbContext>();
 
-    Console.WriteLine(db.Database.CanConnect()
-        ? "MySQL database connected successfully!"
-        : "MySQL database connection failed.");
+    Console.WriteLine("Applying database migrations...");
+    db.Database.Migrate();
+
+    Console.WriteLine("Database migrations applied successfully.");
+
+    RecipeSeeder.Seed(db);
+
+    Console.WriteLine("Recipe seeding completed.");
 }
 catch (Exception ex)
 {
-    Console.WriteLine($"Database connection error: {ex.Message}");
+    Console.WriteLine($"Database initialization error: {ex}");
+    throw;
 }
 if (app.Environment.IsDevelopment())
 {
