@@ -539,9 +539,9 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     try {
 
-        const response = await fetch(
-            "http://localhost:5171/api/Recipes"
-        );
+       const response = await fetch(
+    "https://recipeworld-api.doasp.net/api/Recipes"
+);
 
 
         if (!response.ok) {
