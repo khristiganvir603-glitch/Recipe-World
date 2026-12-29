@@ -453,3 +453,30 @@ nav a:hover {
         font-size: 15px;
     }
 }
+
+/* Homepage mobile header fix */
+@media (max-width: 650px) {
+    body:has(.food-banner) header {
+        width: 100%;
+        min-width: 100%;
+        align-self: stretch;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 12px;
+        gap: 12px;
+        background: #ffffff;
+    }
+
+    body:has(.food-banner) nav {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    body:has(.food-banner) .language {
+        margin: 0 auto;
+    }
+}
